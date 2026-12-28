@@ -1,0 +1,20 @@
+GIMP Palette
+Name: Chakana Challenge
+Columns: 8
+#
+ 24  16  32	00 Ink
+255 255 255	01 White
+255 232 180	02 Cream
+255 204  48	03 Gold
+240 128  32	04 Orange
+208  40  48	05 Red
+ 92  48  36	06 DarkBrown
+164 100  60	07 Brown
+220 164 100	08 Sand
+ 16  84  64	09 DeepGreen
+ 56 152  64	10 Green
+164 212  72	11 LightGreen
+ 36  60 136	12 DeepBlue
+ 56 140 220	13 Blue
+164 220 248	14 PaleBlue
+255   0 255	15 Clear

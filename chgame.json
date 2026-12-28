@@ -1,0 +1,27 @@
+{
+  "id": "chakana-challenge",
+  "title": "CHAKANA CHALLENGE",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Sail between the Incan ports, explore their temples and find the spinning Chakana in each. Climb, jump, fight and gamble your way to all 14.\n\nIts levels and pictures are in CHAKANA.DAT, which comes with it and goes in the root of the SD card.",
+  "genre": "Platformer",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {
+      "control": "D-pad",
+      "action": "Walk, climb ladders and vines; scroll the map; choose in menus. In a sword fight, LEFT / RIGHT step and DOWN puts the sword away"
+    },
+    {
+      "control": "A",
+      "action": "Jump (with LEFT / RIGHT, a running jump); pull a lever; play the wheel; choose; sail"
+    },
+    {
+      "control": "B",
+      "action": "Inventory; back; in a sword fight, strike"
+    },
+    {
+      "control": "START",
+      "action": "Hold 3 s: back to the CHGame menu"
+    }
+  ]
+}

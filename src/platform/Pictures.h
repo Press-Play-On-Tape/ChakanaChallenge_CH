@@ -1,0 +1,96 @@
+#pragma once
+
+// Written by scripts/make_data.py from art/: do not edit.
+
+#include <stdint.h>
+
+enum class Picture : uint8_t {
+    Splash_PPOT,         // 65 x 32, 1
+    Splash_Arrow,        // 5 x 8, 1
+    Splash_Spindle,      // 2 x 8, 1
+    Crate_01,            // 16 x 16, 1
+    Crate_08,            // 16 x 16, 1
+    Crate_10,            // 16 x 16, 1
+    Crate_12,            // 16 x 16, 1
+    Crate_14,            // 16 x 16, 1
+    Crate_15,            // 16 x 16, 1
+    Crate_16,            // 16 x 16, 1
+    Crate_17,            // 16 x 16, 1
+    Crate_18,            // 16 x 16, 1
+    Crate_19,            // 16 x 16, 1
+    Crate_20,            // 16 x 16, 1
+    Crate_21,            // 16 x 16, 1
+    Crate_22,            // 16 x 16, 1
+    Crate_28,            // 16 x 16, 1
+    Crate_29,            // 16 x 16, 1
+    Crate_30,            // 16 x 16, 1
+    Crate_31,            // 16 x 16, 1
+    Crate_34,            // 16 x 16, 4
+    Crate_35,            // 16 x 16, 4
+    Crate_36,            // 16 x 16, 1
+    Crate_37,            // 16 x 16, 1
+    Crate_38,            // 16 x 16, 1
+    Crate_42,            // 16 x 16, 1
+    Crate_43,            // 16 x 16, 1
+    Crate_44,            // 16 x 16, 1
+    Crate_45,            // 16 x 16, 1
+    Crate_46,            // 16 x 16, 1
+    Crate_48,            // 16 x 16, 1
+    Crate_49,            // 16 x 16, 1
+    Crate_50,            // 16 x 16, 1
+    Crate_51,            // 16 x 16, 1
+    Water,               // 16 x 16, 64
+    Spikes_Bottom,       // 16 x 16, 1
+    Item_00,             // 16 x 16, 8
+    Item_01,             // 16 x 16, 8
+    Item_02,             // 16 x 16, 21
+    Item_03,             // 16 x 16, 8
+    Item_04,             // 16 x 16, 3
+    Item_05,             // 16 x 16, 8
+    Item_06,             // 16 x 16, 8
+    Item_07,             // 16 x 16, 8
+    Item_08,             // 16 x 16, 8
+    Item_09,             // 16 x 16, 5
+    Item_09a,            // 5 x 16, 1
+    Item_10,             // 16 x 16, 9
+    Item_12,             // 48 x 32, 11
+    Item_13,             // 16 x 16, 6
+    Item_14,             // 32 x 32, 5
+    Item_16,             // 32 x 16, 16
+    Item_17,             // 16 x 16, 8
+    Item_18,             // 16 x 16, 12
+    Item_19,             // 16 x 16, 16
+    Item_20,             // 16 x 16, 10
+    Item_21,             // 16 x 16, 12
+    Item_21_Action_LH,   // 38 x 32, 16
+    Item_21_Action_RH,   // 38 x 32, 20
+    Item_22,             // 16 x 16, 8
+    Item_23,             // 16 x 16, 8
+    Trebochet_Ball,      // 16 x 16, 18
+    Arrow,               // 11 x 8, 2
+    Glint,               // 16 x 16, 8
+    Buzz,                // 16 x 16, 16
+    Sword_Wound,         // 6 x 16, 8
+    Player,              // 16 x 16, 144
+    Player_Bounce,       // 16 x 24, 2
+    Enemy,               // 16 x 16, 96
+    Waves,               // 128 x 8, 6
+    Palm1,               // 42 x 48, 1
+    Palm2,               // 34 x 48, 1
+    Palm5,               // 16 x 24, 1
+    Palm6,               // 19 x 24, 1
+    Boat,                // 81 x 105, 1
+    Boat_Small,          // 10 x 16, 8
+    Map,                 // 32 x 32, 144
+    Port_Marks,          // 7 x 7, 2
+    Logo,                // 126 x 46, 1
+    Chakana,             // 32 x 32, 20
+    Scroll,              // 56 x 64, 1
+    Panel,               // 32 x 128, 1
+    Hearts,              // 8 x 7, 2
+    Coin,                // 7 x 7, 1
+    Cursor,              // 18 x 18, 1
+    Cursor_Words,        // 24 x 9, 1
+    Map_Ring,            // 15 x 15, 1
+    None,
+};
